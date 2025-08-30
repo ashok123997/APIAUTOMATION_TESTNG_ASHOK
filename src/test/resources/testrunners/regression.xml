@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="API Regression suite" verbose="4">
+<listeners>
+    <listener class-name="com.aventstack.chaintest.plugins.ChainTestListener"/>
+</listeners>
+
+	<test name="Gorest Create API Test">
+		<classes>
+			<class name="com.qa.api.gorest.tests.CreateUserTest" />
+		</classes>
+	</test>
+
+	<test name="Gorest Get User API Test">
+		<classes>
+			<class name="com.qa.api.gorest.tests.GetUserTest" />
+		</classes>
+	</test>
+
+	<test name="Gorest API Serialization and Deserialization Test">
+		<classes>
+			<class
+				name="com.qa.api.gorest.tests.getUserTestwithSerializeAndDeserialize" />
+		</classes>
+	</test>
+
+	<test name="Gorest Update API Test">
+		<classes>
+			<class name="com.qa.api.gorest.tests.UpdateUserTest" />
+		</classes>
+	</test>
+
+	<test name="Gorest Delete API Test">
+		<classes>
+			<class name="com.qa.api.gorest.tests.DeleteUserTest" />
+		</classes>
+	</test>
+
+	<test name="Amadeus API Test">
+		<classes>
+			<class name="com.qa.api.amadeus.getAuth2AmadeusAPITest" />
+		</classes>
+	</test>
+
+	<test name="Basic Auth API Test">
+		<classes>
+			<class name="com.qa.api.basicAuth.tests.BasicAuthTest" />
+		</classes>
+	</test>
+
+	<test name="Contacts API Test">
+		<classes>
+			<class name="com.qa.api.contacts.tests.contactsAPITest" />
+		</classes>
+	</test>
+
+	<test name="Products API Test">
+		<classes>
+			<class name="com.qa.api.products.tests.ProductAPITest" />
+		</classes>
+	</test>
+
+	<test name="schema Test">
+		<classes>
+			<class name="com.qa.api.schema.tests.goRestUserTest" />
+		</classes>
+	</test>
+</suite>

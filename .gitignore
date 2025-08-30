@@ -1,0 +1,67 @@
+# ---------------------------
+# Maven / Build
+# ---------------------------
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# ---------------------------
+# IntelliJ IDEA
+# ---------------------------
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# ---------------------------
+# Eclipse
+# ---------------------------
+.project
+.classpath
+.settings/
+bin/
+.factorypath
+# ---------------------------
+# VS Code
+# ---------------------------
+.vscode/
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+logs/
+log/
+
+# ---------------------------
+# Reports (TestNG / Cucumber / Allure / Extent)
+# ---------------------------
+/allure-results/
+/allure-report/
+/test-output/
+/surefire-reports/
+/extent-report/
+/reports/
+/html-report/
+
+# ---------------------------
+# OS / Misc
+# ---------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ---------------------------
+# Environment / Secrets
+# ---------------------------
+*.env
+.env.local
+*.properties.local
+credentials/
+secrets/

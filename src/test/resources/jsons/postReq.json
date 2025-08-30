@@ -1,0 +1,10 @@
+{
+	  "firstName": "Ashok",
+	  "lastName": "Bade",
+	  "age": 30,
+	  "address": {
+	    "street": "123 Main St",
+	    "city": "Pune",
+	    "postalCode": "411001"
+}
+}
